@@ -1,0 +1,45 @@
+body{
+	background: #DB7093 url('imagens/fundo23.jpg') ;
+	font:18px Arial, Helvetica;
+}
+
+#principal{
+	width: 900px;
+}
+
+#menu{
+ background: #E0E0E0;
+ padding: 18px;
+ width: 1212px;
+ font-size: 25px 
+}
+
+.contenido{
+background: #FFC0CB;
+ padding: 18px;
+ width: 1212px;
+ font-size: 25px;
+}
+
+a {
+	color: #C75B7C;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 9px;
+}
+
+.centralizar{
+	text-align: center;
+	padding: 18px;
+    width: 1212px;
+    font-size: 25px 
+}
+
+.img-cardapio{
+	border:10px solid #E0E0E0;
+}
+
+h1 {
+color:#C71585 ;
+font-size: 1.2em;
+}
